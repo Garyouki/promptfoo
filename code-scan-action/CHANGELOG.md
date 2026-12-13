@@ -4,14 +4,13 @@ All notable changes to this package will be documented in this file.
 
 ## [0.3.0](https://github.com/promptfoo/promptfoo/compare/code-scan-action-0.2.3...code-scan-action-0.3.0) (2026-12-13)
 
-
 ### ⚠ BREAKING CHANGES
 
-* **deps:** make OpenCode and Docker npm opt-in and harden builds ([#13102](https://github.com/promptfoo/promptfoo/issues/13102))
+- **deps:** make OpenCode and Docker npm opt-in and harden builds ([#13102](https://github.com/promptfoo/promptfoo/issues/13102))
 
 ### Bug Fixes
 
-* **deps:** make OpenCode and Docker npm opt-in and harden builds ([#13102](https://github.com/promptfoo/promptfoo/issues/13102)) ([72a051d](https://github.com/promptfoo/promptfoo/commit/72a051da4c54e1eef1f77397805b53fe4b471150))
+- **deps:** make OpenCode and Docker npm opt-in and harden builds ([#13102](https://github.com/promptfoo/promptfoo/issues/13102)) ([72a051d](https://github.com/promptfoo/promptfoo/commit/72a051da4c54e1eef1f77397805b53fe4b471150))
 
 ## [0.2.3](https://github.com/promptfoo/promptfoo/compare/code-scan-action-0.2.2...code-scan-action-0.2.3) (2026-11-18)
 
